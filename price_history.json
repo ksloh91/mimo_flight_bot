@@ -35,7 +35,7 @@
       "total_duration": 655
     },
     "currency": "MYR",
-    "cursor": 38,
+    "cursor": 41,
     "last_updated": "2026-12-03T14:32:09.517925+00:00",
     "prices": [
       1649,
@@ -168,10 +168,9 @@
       "total_duration": 1600
     },
     "currency": "MYR",
-    "cursor": 62,
-    "last_updated": "2026-12-03T14:32:20.395196+00:00",
+    "cursor": 63,
+    "last_updated": "2026-12-04T08:52:06.387346+00:00",
     "prices": [
-      2034,
       2038,
       2132,
       2131,
@@ -260,7 +259,8 @@
       2062,
       2031,
       2030,
-      2035
+      2035,
+      1962
     ],
     "route_label": "KUL -> TPE -> NRT -> KUL"
   }
